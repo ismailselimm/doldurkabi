@@ -1,6 +1,6 @@
-# DoldurKabı: pet adoption and lost-pet listings in Turkey
+# DoldurKabı: everything for your pet in one app
 
-DoldurKabı is a free app and website for pet adoption listings and lost or found pet listings in Turkey (iOS, Android, Huawei AppGallery, web).
+DoldurKabı is a free pet app for Turkey that brings everything for your pet together: adoption and lost-pet listings, vet search and booking, vaccination reminders, a QR pet ID, and pet-care providers such as dog walkers and sitters.
 
 - Website: https://doldurkabi.com
 - App page: https://doldurkabi.com/sahiplendirme-uygulamasi
